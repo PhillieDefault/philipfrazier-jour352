@@ -1,0 +1,194 @@
+body {
+  margin: 0;
+  background-color: #ffffff;
+  color: #121212;
+  font-family: "Libre Baskerville", serif;
+  line-height: 1.7;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.hero {
+  position: relative;
+  min-height: 100vh;
+  background-image: url("SoniaHug_StreetView.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  padding-top: 30vh;
+  padding-bottom: 10vh;
+}
+
+.kicker {
+  font-size: 0.95rem;
+  opacity: 0.9;
+  margin-bottom: 0.8rem;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+}
+
+.deck {
+  font-size: 1.2rem;
+  max-width: 720px;
+  margin: 0.75rem auto 1rem auto;
+}
+
+.byline {
+  font-size: 0.9rem;
+  opacity: 0.85;
+  margin-bottom: 0;
+}
+
+.story-wrapper {
+  background-color: #ffffff;
+  padding: 4rem 0;
+}
+
+.story-container {
+  max-width: 820px;
+}
+
+.lead {
+  font-size: 1.2rem;
+}
+
+figure {
+  margin: 3rem 0;
+}
+
+figcaption {
+  font-size: 0.85rem;
+  color: #555555;
+  margin-top: 0.6rem;
+}
+
+.pull-quote {
+  font-size: 1.5rem;
+  font-weight: 700;
+  border-left: 4px solid #000000;
+  padding-left: 1rem;
+  margin: 3rem 0;
+}
+
+.pull-quote-attrib {
+  display: block;
+  font-size: 0.95rem;
+  font-weight: 400;
+  margin-top: 0.7rem;
+  color: #333333;
+}
+
+.sidebar {
+  background-color: #f2f2f2;
+  padding: 1.75rem;
+  margin: 3rem 0;
+}
+
+.sidebar h3 {
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.sidebar ul {
+  padding-left: 1.1rem;
+}
+
+.sidebar-source {
+  margin-top: 1rem;
+  font-size: 0.85rem;
+  color: #444444;
+}
+
+.story-divider {
+  margin: 3rem 0 1.5rem 0;
+}
+
+.creditline,
+.graphics-link {
+  font-size: 0.9rem;
+  color: #444444;
+}
+
+/* Sans-serif for UI text (requires Inter loaded in your HTML) */
+.kicker,
+.byline,
+figcaption,
+.sidebar,
+.sidebar h3,
+.sidebar-source,
+.creditline,
+.graphics-link,
+a {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", Arial, sans-serif;
+}
+
+/* Graphics sizing (for <figure class="graphic"> blocks) */
+.graphic {
+  margin: 3rem 0;
+}
+
+.graphic img {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  border: 1px solid #e6e6e6;
+  border-radius: 10px;
+}
+
+.graphic figcaption {
+  max-width: 760px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #444444;
+}
+
+/* Link states: normal, hover, visited */
+a {
+  color: #121212;
+  text-decoration: underline;
+}
+
+a:hover {
+  text-decoration: none;
+}
+
+a:visited {
+  color: #4a4a4a;
+}
+
+@media (max-width: 768px) {
+  .hero-content {
+    padding-top: 24vh;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .deck {
+    font-size: 1.05rem;
+  }
+
+  .pull-quote {
+    font-size: 1.2rem;
+  }
+}
